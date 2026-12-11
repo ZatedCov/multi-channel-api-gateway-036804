@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b0f14;
+    color: #e6edf3;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.grid-surface {
+  background-image:
+    linear-gradient(to right, rgba(30, 39, 51, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 39, 51, 0.35) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
